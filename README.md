@@ -1,7 +1,10 @@
 # Rubik's Cube Solver v2
 
-[![Reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/candaraz/rubiks-cube-solver-01-run-20261206-v2/reward.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261206)
-[![Competition](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261206)
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/candaraz/rubiks-cube-solver-01-run-20261206-v2/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/candaraz/rubiks-cube-solver-01-run-20261206-v2/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+
+Built for the [make.fun Rubik's Cube Solver bounty](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206).
 
 A Kociemba two-phase solver for the make.fun Rubik's Cube solver competition
 (rubiks-cube-solver-01-run-20261206). One program answers all 10 cubes of a set
